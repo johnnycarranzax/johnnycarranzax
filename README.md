@@ -1,10 +1,8 @@
 
 <h1 color='red' align="center">
-Full-Stack Developer |  React.js, Vue.js, Node.js, Laravel
+Full-Stack Developer with AI experience
 
 </h1>
-
-
 
 
 📞Beyond my professional interests, I also value building connections and making friends within the tech community. 
@@ -13,16 +11,15 @@ If you share a similar passion for technology and are interested in connecting w
 
 🚀 <b>Confidently in the direction of your dreams. Live the life you have imagined.</b>
 
-Work guarantee 🎖️ | Quick answers ⚡️ | Always quality work ✅ | 7+ Years Experience 💻 | Full Stack Engineer | Scalable Web App Specialist
+Work guarantee 🎖️ | Quick answers ⚡️ | Always quality work ✅ | 10+ Years Experience 💻 | Full Stack Engineer | AI Experience
 
 🧠 TECH STACK
-Next | React | Node | Express | Supabase | MongoDB | PostgreSQL | MySQL | TypeScript | Tailwind CSS | Azure | AWS | GraphQL | REST APIs | Docker | CI/CD
+React | Vue | Node | Javascript | TypeScript | Python | AWS | GraphQL | REST APIs | Docker | CI/CD
 
 💼 SERVICES
 Custom Web App Development (Frontend & Backend)
 Modern Website Development (Next, React)
 API Design & Integration (Node, Express.js, Supabase)
-Real-time Web Apps & Dashboards (Socket, Supabase Realtime)
 Cloud Deployment & Management (Azure, AWS)
 Database Design & Optimization (MongoDB, PostgreSQL, MySQL)
 Responsive UI Development (Tailwind CSS, Bootstrap, Redux)
@@ -46,7 +43,7 @@ Let's build something exceptional from MVPs to enterprise-grade web platforms. L
 #### 🔥Major Programming Languages:
 
   <div align="left">
-    <img src="https://skillicons.dev/icons?i=js,ts,threejs,php,py" />
+    <img src="https://skillicons.dev/icons?i=js,ts,php,py" />
   </div>
 
 <!-- Libraries and Frameworks -->
